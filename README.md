@@ -81,3 +81,5 @@ Após entrar, é possível cadastrar novos usuários e editar os existentes.
     │   └── user.repo.ts     # Acesso ao AsyncStorage
     └── theme.ts             # Cores do app
 ```
+
+Márcio Jarros - Mobile Applications
